@@ -1,0 +1,89 @@
+﻿
+
+
+#timeline-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: relative;
+    padding: 20px;
+}
+
+#timeline-container h3 {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    text-align: left;
+    font-weight: bold;
+    color: rgb(20, 0, 31)
+
+}
+
+    #timeline-container h2 {
+        font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        text-align: left;
+        font-weight: bold;
+        color: rgb(248, 240, 248);
+        font-size: 70px;
+
+    }
+
+#timeline-container iframe {
+    border-radius: 70px
+}
+
+.timeline-item {
+    margin-bottom: 50px;
+    padding-left: 37%;
+
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.6s ease-out, transform 0.6s ease-out;
+}
+
+    .timeline-item.fade-in {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+.timeline-item h2{
+    padding-left 20px;
+}
+
+
+    .timeline-item::before {
+        content: '';
+        position: absolute;
+        top: 0;
+        left: 50%;
+        width: 20px;
+        height: 20px;    
+        border-radius: 50%;
+    }
+
+
+.timeline-item img {
+    height: 600px;
+    width: 600px;
+    object-fit: cover;
+    border-radius: 70px;
+    
+    
+}
+
+
+
+h1{
+    color: rgb(15, 0, 25);
+    font-family:Cambria, Cochin, Georgia, Times, Times New Roman, serif;
+    text-align: center;
+    font-weight: bold;
+    font-size: 50px;
+    background-color: rgb(172, 59, 204, 0.38);
+    height: 80px;
+    margin-top: 2px;
+    margin-bottom: 0px;
+}
+
+body {
+    background-image: linear-gradient(to left,rgb(133, 91, 150),rgb(248, 240, 248) );
+    
+}

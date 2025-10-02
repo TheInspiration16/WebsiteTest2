@@ -1,0 +1,43 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Mi</title>
+    <link rel="stylesheet" href="../../Assets/css/timeline.css" />
+    <link rel="stylesheet" href="../../Assets/css/menuStyle.css" />
+    <script src="../../Assets/js/menuStyle.js"></script>
+    <script src="../../Assets/js/timeline.js"></script>
+
+</head>
+<body>
+    <nav>
+        <a href="sobremi.html"class="active">Sobre Mí</a>
+        <a href="youtubers.html"class="active">YouTubers</a>
+        <a href="pasatiempos.html"class="active">Pasatiempos</a>
+        <a href="animes.html"class="active">Animes</a>
+        <a href="contacto.html"class="active">Contacto</a>
+    </nav>
+    <main>
+        <h1>Sobre Mi</h1>
+        <div  id="timeline-container" >
+            <iframe src="https://drive.google.com/file/d/1X0wcGUKREzefnKzEobLqZVMBLFF-LXhq/preview" width="340" height="460" allow="autoplay"></iframe>
+            <h3>{{usuario.nombre}}</h3>
+            <h3>Fecha de nacimiento: {{usuario.fecha_nacimiento}}</h3>
+            <h2>Genealogía Hasta Los Abuelos</h2>
+        </div>
+       
+        {{for genealogia in genealogias}}
+        <div class="timeline-item" style="top: {{ (for.index  * 700) + 850 }}px;">
+            <img src="{{genealogia.imagen_url}}" alt="{{genealogia.nombre}}" />
+            <h2>{{genealogia.nombre}}</h2>
+            <h3>{{genealogia.parentesco}}</h3>
+
+        </div>
+
+        {{ end }}
+    </main>
+</body>
+</html>
+
+

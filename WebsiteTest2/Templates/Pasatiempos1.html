@@ -1,0 +1,44 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Pasatiempos</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="../../Assets/css/pasatiempos.css" />
+    <link rel="stylesheet" href="../../Assets/css/menuStyle.css" />
+    <script src="../../Assets/js/menuStyle.js"></script>
+
+
+
+</head>
+<body>
+    <nav>
+        <a href="sobremi.html">Sobre Mí</a>
+        <a href="youtubers.html">YouTubers</a>
+        <a href="pasatiempos.html" class="active">Pasatiempos</a>
+        <a href="animes.html">Animes</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+    <main class="container mt-4">
+        <h1 class="text-center">Pasatiempos</h1>
+
+        {{ for pasatiempo in pasatiempos }}
+        <div class="card mb-4">
+            <div class="card-body">
+                <h2 class="card-title">{{ pasatiempo.pasatiempo_nombre }}</h2>
+                <p class="card-text">{{ pasatiempo.pasatiempo_descripcion }}</p>
+
+                <div class="galeria row">
+                    {{ for imagen in pasatiempo.pasatiempo_imagenes }}
+                    <div class="col-6 col-md-4 col-lg-3">
+                        <img src="{{ imagen.imagen_url }}" class="img-fluid rounded" alt="Imagen de {{ pasatiempo.pasatiempo_nombre }}">
+                    </div>
+                    {{ end }}
+                </div>
+            </div>
+        </div>
+        {{ end }}
+    </main>
+</body>
+</html>

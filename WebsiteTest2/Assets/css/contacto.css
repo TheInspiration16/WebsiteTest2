@@ -1,0 +1,34 @@
+﻿
+.container {
+    max-width: 800px;
+}
+
+#contactForm {
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    background-color: #f9f9f9;
+}
+
+.social-icon {
+    font-size: 3rem; 
+    color: #333; 
+    margin: 0 15px; 
+    transition: color 0.3s ease;
+}
+
+    .social-icon:hover {
+        color: dodgerblue;
+    }
+
+.fa-facebook:hover {
+    color: #4267B2;
+}
+
+.fa-twitter:hover {
+    color: #1DA1F2;
+}
+
+.fa-instagram:hover {
+    color: #E1306C;
+}

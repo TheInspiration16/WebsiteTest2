@@ -1,0 +1,33 @@
+﻿<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Pasatiempos</title>
+</head>
+<body>
+    <nav>
+        <a href="sobremi.html">Sobre Mí</a>
+        <a href="youtubers.html">YouTubers</a>
+        <a href="pasatiempos.html">Pasatiempos</a>
+        <a href="animes.html">Animes</a>
+        <a href="contacto.html">Contacto</a>
+    </nav>
+    <main>
+        <h1>Pasatiempos</h1>
+
+        {{ for pasatiempo in pasatiempos }}
+        <div class="pasatiempo">
+            <h2>{{ pasatiempo.PasatiempoNombre }}</h2>
+            <p>{{ pasatiempo.PasatiempoDescripcion }}</p>
+
+            <div class="galeria">
+                {{ for imagen in pasatiempo.PasatiempoImagenes }}
+                <img src="{{ imagen.ImagenUrl }}" alt="Imagen de {{ pasatiempo.PasatiempoNombre }}">
+                {{ end }}
+            </div>
+        </div>
+        {{ end }}
+    </main>
+</body>
+</html>
